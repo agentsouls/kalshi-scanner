@@ -1,0 +1,7 @@
+name: kalshi-scanner
+version: 1.0.0
+description: Kalshi prediction market scanner — 6 scanners, CFTC-regulated market intelligence
+price: 20
+currency: USDC
+payment_address: GyPhG2mBWuWGBHou9cPfDdoPMnuPYcM9QhmY4VP26ggv
+author: capitalflow93
